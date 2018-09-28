@@ -42,10 +42,22 @@ To get the IDs you use the command **show snmp mib ifmib ifindex** on your Cisco
 To start AS-Stats poller:
 
 `/home/AS-Stats/start_asstatd.sh`
+```
+#!/bin/bash
+/usr/bin/nohup /home/AS-Stats/bin/asstatd.pl -P 0 -p 9000 -r /home/AS-Stats/rrd -k /home/AS-Stats/conf/knownlinks &
+#sleep 2
+ps aux | grep asstatd
+```
+
 
 To stop AS-Stats poller:
 
 `/home/AS-Stats/kill_asstatd.sh`
+```
+#!/bin/bash
+/usr/bin/pkill -f asstatd
+ps aux | grep asstatd
+```
 
 Also you need to add a cronjob for AS-Stats:
 ```
