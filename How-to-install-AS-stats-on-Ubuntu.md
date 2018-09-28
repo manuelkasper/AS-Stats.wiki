@@ -184,6 +184,9 @@ a2ensite mysite.domain.com
 
 Now it should work for you. Enjoy :)
 
+# Debugging
+`tcpdump -i ens160 -n udp port 9000 -T cnfp`
+
 # Inspiration and sources
 ```
 https://github.com/manuelkasper/AS-Stats
