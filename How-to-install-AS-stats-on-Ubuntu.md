@@ -46,7 +46,7 @@ To start AS-Stats poller:
 The script contains this:
 ```
 #!/bin/bash
-/usr/bin/nohup /home/AS-Stats/bin/asstatd.pl -P 0 -p 9000 -r /home/AS-Stats/rrd -k /home/AS-Stats/conf/knownlinks &
+/usr/bin/nohup /home/AS-Stats/bin/asstatd.pl -r /home/AS-Stats/rrd -k /home/AS-Stats/conf/knownlinks -a YOURASN &
 #sleep 2
 ps aux | grep asstatd
 ```
