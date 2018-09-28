@@ -244,6 +244,8 @@ $top_intervals[] = array(
 /* END - no closing php tag needed here (prevents problems with stray whitespace) */
 ```
 
+Another good file to know is **/home/AS-Stats/www/asinfo.txt**. Mod it to your liking.
+
 Now it should work for you. Enjoy :)
 
 # Debugging
