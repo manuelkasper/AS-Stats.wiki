@@ -75,7 +75,7 @@ ip flow-export version 5 origin-as
 ip flow-aggregation cache as
  cache timeout active 5
  cache entries 16384
- export destination 79.138.0.141 9000
+ export destination **ASSTATSIP** 9000
  enabled
  exit
 int te5/6
